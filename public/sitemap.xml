@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- / -->
+  <url>
+    <loc>https://zarabeautecannes.com/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- /services -->
+  <url>
+    <loc>https://zarabeautecannes.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- /spa -->
+  <url>
+    <loc>https://zarabeautecannes.com/spa</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/spa"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/spa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/spa"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/spa"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/spa"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/spa"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/spa"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- /services/massages -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/massages</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/massages"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/massages"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/massages"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/massages"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/massages"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/massages"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/massages"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/facial-treatments -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/facial-treatments</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/facial-treatments"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/facial-treatments"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/facial-treatments"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/facial-treatments"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/facial-treatments"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/facial-treatments"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/facial-treatments"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/hair-services -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/hair-services</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/hair-services"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/hair-services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/hair-services"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/hair-services"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/hair-services"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/hair-services"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/hair-services"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/manicure-nails -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/manicure-nails</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/manicure-nails"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/manicure-nails"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/manicure-nails"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/manicure-nails"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/manicure-nails"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/manicure-nails"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/manicure-nails"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/beauty-treatments -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/beauty-treatments</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/beauty-treatments"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/beauty-treatments"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/beauty-treatments"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/beauty-treatments"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/beauty-treatments"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/beauty-treatments"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/beauty-treatments"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/drainage-lymphatique -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/drainage-lymphatique</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/drainage-lymphatique"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/drainage-lymphatique"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/drainage-lymphatique"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/drainage-lymphatique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/drainage-lymphatique"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/drainage-lymphatique"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/drainage-lymphatique"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/extensions-cils -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/extensions-cils</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/extensions-cils"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/extensions-cils"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/extensions-cils"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/extensions-cils"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/extensions-cils"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/extensions-cils"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/extensions-cils"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/maquillage-semi-permanent -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/maquillage-semi-permanent</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/maquillage-semi-permanent"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/maquillage-semi-permanent"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/maquillage-semi-permanent"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/maquillage-semi-permanent"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/maquillage-semi-permanent"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/maquillage-semi-permanent"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/maquillage-semi-permanent"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/gommages-rituels-corps -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/gommages-rituels-corps</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/gommages-rituels-corps"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/gommages-rituels-corps"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/gommages-rituels-corps"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/gommages-rituels-corps"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/gommages-rituels-corps"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/gommages-rituels-corps"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/gommages-rituels-corps"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /services/bronzage-bio -->
+  <url>
+    <loc>https://zarabeautecannes.com/services/bronzage-bio</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/services/bronzage-bio"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/services/bronzage-bio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/services/bronzage-bio"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/services/bronzage-bio"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/services/bronzage-bio"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/services/bronzage-bio"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/services/bronzage-bio"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /private-spa -->
+  <url>
+    <loc>https://zarabeautecannes.com/private-spa</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/private-spa"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/private-spa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/private-spa"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/private-spa"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/private-spa"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/private-spa"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/private-spa"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /contact -->
+  <url>
+    <loc>https://zarabeautecannes.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/contact"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/contact"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /meilleur-spa-cannes -->
+  <url>
+    <loc>https://zarabeautecannes.com/meilleur-spa-cannes</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/meilleur-spa-cannes"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/meilleur-spa-cannes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/meilleur-spa-cannes"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/meilleur-spa-cannes"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/meilleur-spa-cannes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/meilleur-spa-cannes"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/meilleur-spa-cannes"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /reservation -->
+  <url>
+    <loc>https://zarabeautecannes.com/reservation</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/reservation"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/reservation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/reservation"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/reservation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/reservation"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/reservation"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/reservation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- /vip-hotels -->
+  <url>
+    <loc>https://zarabeautecannes.com/vip-hotels</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/vip-hotels"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/vip-hotels"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/vip-hotels"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/vip-hotels"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/vip-hotels"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/vip-hotels"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/vip-hotels"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- /events -->
+  <url>
+    <loc>https://zarabeautecannes.com/events</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/events"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/events"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/events"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/events"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/events"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/events"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/events"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- /blog -->
+  <url>
+    <loc>https://zarabeautecannes.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/blog"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/blog"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/blog"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/blog"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/blog"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- /faq -->
+  <url>
+    <loc>https://zarabeautecannes.com/faq</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/faq"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/faq"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/faq"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- /about-cannes -->
+  <url>
+    <loc>https://zarabeautecannes.com/about-cannes</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/about-cannes"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/about-cannes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/about-cannes"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/about-cannes"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/about-cannes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/about-cannes"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/about-cannes"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- /gallery -->
+  <url>
+    <loc>https://zarabeautecannes.com/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/gallery"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- /mentions-legales -->
+  <url>
+    <loc>https://zarabeautecannes.com/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/mentions-legales"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- /politique-confidentialite -->
+  <url>
+    <loc>https://zarabeautecannes.com/politique-confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zarabeautecannes.com/politique-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zarabeautecannes.com/politique-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zarabeautecannes.com/en/politique-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zarabeautecannes.com/it/politique-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zarabeautecannes.com/ar/politique-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zarabeautecannes.com/ru/politique-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zarabeautecannes.com/zh/politique-confidentialite"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>
